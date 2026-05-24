@@ -15,9 +15,9 @@
 
   <project
       path="kernel/oneplus/sm8150"
-      name="LineageOS/android_kernel_oneplus_sm8150"
+      name="jhaidh277/aandroid_kernel_oneplus_sm8150"
       remote="github"
-      revision="lineage-23.2" />
+      revision="in-jh" />
   
   <project
       path="vendor/oneplus/hotdogb"
